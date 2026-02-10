@@ -1,26 +1,45 @@
 @import "tailwindcss";
 
+/* --------------------
+   Theme Variables
+-------------------- */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --background: #f0fdf4;  /* light greenish */
+  --foreground: #1f2937;  /* dark slate */
+  --primary: #3b82f6;     /* blue */
+  --secondary: #f472b6;   /* pink */
+  --accent: #f59e0b;      /* orange */
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #0f172a;  /* dark navy */
+    --foreground: #f8fafc;  /* off-white */
+    --primary: #60a5fa;     /* lighter blue */
+    --secondary: #f9a8d4;   /* lighter pink */
+    --accent: #fbbf24;      /* yellow */
   }
 }
 
+/* --------------------
+   Base Styles
+-------------------- */
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--secondary);
+}
+
+button {
+  cursor: pointer;
 }
